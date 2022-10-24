@@ -1,8 +1,8 @@
 
 ### Users
-| First Header  | Second Header | third Header |
+| Column name  | Column type | Constraints |
 | ------------- | ------------- | ------------ |
-| Content Cell  | Content Cell  | Content Cell |
+| id  | int  | primary key |
 | Content Cell  | Content Cell  | Content Cell |
 
 | First Header  | Second Header |
