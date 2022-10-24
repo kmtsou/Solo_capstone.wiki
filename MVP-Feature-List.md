@@ -1,5 +1,5 @@
 ## Feature 1
-*Something
+* Something.
 
 ## Feature 2
 
