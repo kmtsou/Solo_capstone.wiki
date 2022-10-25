@@ -1,12 +1,13 @@
-## Feature 1
+## Posts
+### As a logged in user
 * Something.
 
-## Feature 2
+## Comments
 
-## Feature 3
+## Communities
 
-## Feature 4
+## Votes
 
-## Bonus Feature 1
+## Search
 
 ## Bonus Feature 2
