@@ -1,5 +1,5 @@
 ## Posts
-### As a logged in user
+#### As a logged in user
 * Something.
 
 ## Comments
