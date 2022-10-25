@@ -9,3 +9,6 @@ signup modal:
 
 sample community page:
 ![redditsamplecommunity](https://user-images.githubusercontent.com/101781631/197831699-8a6b5ce0-93b9-4788-9256-02ce79ef8a4a.png)
+
+comment tree structure:
+![redditcomment](https://user-images.githubusercontent.com/101781631/197847710-c976ebbf-94d9-45e0-86b9-34b3717cc4e0.png)
