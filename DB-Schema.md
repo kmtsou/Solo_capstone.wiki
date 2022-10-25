@@ -7,7 +7,7 @@
 | lastName | varchar | not null |
 | email | varchar | not null |
 | hashedPassword | varchar | not null |
-| 
+
 
 ### Companies
 | Column name  | Column type | Constraints |
