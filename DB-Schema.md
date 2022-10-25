@@ -3,26 +3,59 @@
 | Column name  | Column type | Constraints |
 | ------------ | ----------- | ----------- |
 | id | int | primary key |
-| firstName | varchar | not null |
-| lastName | varchar | not null |
-| email | varchar | not null |
+| username | varchar | not null |
 | hashedPassword | varchar | not null |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
 
-
-### Companies
+### Communities
 | Column name  | Column type | Constraints |
 | ------------ | ----------- | ----------- |
 | id | int | primary key |
-| Content Cell  | Content Cell  | |
+| name | varchar | not null |
+| description | varchar | not null |
+| owner_id | int | not null |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
 
-### Watchlists
+### Community followers
 | Column name  | Column type | Constraints |
 | ------------ | ----------- | ----------- |
 | id | int | primary key |
-| Content Cell  | Content Cell  | |
+| community_id | int | not null |
+| user_id | int | not null |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
 
-### Transactions
+### Posts
 | Column name  | Column type | Constraints |
 | ------------ | ----------- | ----------- |
 | id | int | primary key |
-| Content Cell  | Content Cell  | |
+| title | varchar | not null |
+| content | varchar | not null |
+| poster_id | int | not null |
+| community_id | int | not null |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
+
+### Comments
+| Column name  | Column type | Constraints |
+| ------------ | ----------- | ----------- |
+| id | int | primary key |
+| content | varchar | not null |
+| commenter_id | int | not null |
+| post_id | int | not null |
+| parent_id | int | |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
+
+### Votes
+| Column name  | Column type | Constraints |
+| ------------ | ----------- | ----------- |
+| id | int | primary key |
+| vote | boolean | not null |
+| user_id | int | not null |
+| parent_type | varchar | not null |
+| parent_id  | int | not null |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
