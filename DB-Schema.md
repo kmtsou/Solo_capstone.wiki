@@ -1,3 +1,7 @@
+db image:
+![redditdb](https://user-images.githubusercontent.com/101781631/197835002-747cf19e-62a7-4e4a-87ad-c5ab13076afe.png)
+
+
 
 ### Users
 | Column name  | Column type | Constraints |
