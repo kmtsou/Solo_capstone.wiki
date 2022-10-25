@@ -1,5 +1,6 @@
 db image:
-![redditdb](https://user-images.githubusercontent.com/101781631/197835002-747cf19e-62a7-4e4a-87ad-c5ab13076afe.png)
+![redditdbimage](https://user-images.githubusercontent.com/101781631/197835361-32483bd1-10ba-4cf9-b863-735a3102f771.png)
+
 
 
 
