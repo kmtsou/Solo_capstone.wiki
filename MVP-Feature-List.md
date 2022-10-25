@@ -1,12 +1,21 @@
-## Feature 1
-* Something.
+## Posts
+* Logged in users can make posts within a community page.
+- Anyone can view these posts.
 
-## Feature 2
+## Comments
+- Logged in users can leave comments on posts or other comments.
+- Anyone can view these comments.
 
-## Feature 3
+## Communities
+- Logged in users can join/follow communities.
+- Logged in users can create communities.
+- Anyone can view these communities and their associated posts and comments.
 
-## Feature 4
+## Votes
+- Logged in users can upvote and downvote posts and comments.
+- Anyone can see the net aggregate votes on any post/comment.
 
-## Bonus Feature 1
+## Search
+- Anyone can search for communities.
 
 ## Bonus Feature 2
